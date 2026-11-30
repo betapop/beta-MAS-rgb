@@ -14,7 +14,7 @@ A collections of spacerooms themed around a certain color for your [Monika After
 
 |  |  |
 | --- | --- |
-| <img width="452" height="254" alt="image" src="https://github.com/betapop/beta-MAS-rgb/blob/main/Images/red.png?raw=true" /> | Orange |
+| <img width="452" height="254" alt="image" src="https://github.com/betapop/beta-MAS-rgb/blob/main/Images/red.png?raw=true" /> | <img width="452" height="254" alt="image" src="https://github.com/betapop/beta-MAS-rgb/blob/main/Images/orange.png?raw=true" /> |
 | <img width="452" height="254" alt="image" src="https://github.com/betapop/beta-MAS-rgb/blob/main/Images/yellow.png?raw=true" /> | <img width="452" height="254" alt="image" src="https://github.com/betapop/beta-MAS-rgb/blob/main/Images/green.png?raw=true" /> |
 | <img width="452" height="254" alt="image" src="https://github.com/betapop/beta-MAS-rgb/blob/main/Images/blue.png?raw=true" /> | Purple |
 | <img width="452" height="254" alt="image" src="https://github.com/betapop/beta-MAS-rgb/blob/main/Images/black.png?raw=true" /> | Rainbow |
